@@ -1,0 +1,8 @@
+POST http://localhost:8080
+Content-Type: application/json
+
+{
+    "toan":50,
+    "van": 7,
+    "anh": 9
+}
